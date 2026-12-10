@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll) settings: keep README.md in the repository only, not on the website.
+exclude:
+  - README.md
