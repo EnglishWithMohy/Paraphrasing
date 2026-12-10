@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Art of Paraphrasing · FINGERPRINT C1</title>
+<meta name="description" content="Bilingual (English/Persian) C1 self-study lesson on paraphrasing, with audio for every English sentence.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top">LINGUAPRINT <span>/ FINGERPRINT</span></a>
+    <a class="toplink" href="#contents">Contents</a>
+    <span class="now" id="now" aria-live="polite"></span>
+    <div class="controls">
+      <button type="button" class="ctrl" id="pauseBtn" disabled>Pause</button>
+      <button type="button" class="ctrl" id="stopBtn" disabled title="Stop (Esc)">Stop</button>
+      <label class="speed-label">Speed
+        <select id="speed">
+          <option value="0.75">0.75×</option>
+          <option value="1" selected>1×</option>
+          <option value="1.25">1.25×</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="error" id="error" role="alert" hidden>
+    <p id="errorText"></p>
+    <button type="button" id="errorClose" aria-label="Close message">✕</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== Cover (page 1) ===== -->
+<section class="card cover" id="cover">
+  <p class="brandline">LINGUAPRINT <span>/ FINGERPRINT</span></p>
+  <div class="rings" aria-hidden="true">
+    <div class="ring outer"></div>
+    <div class="ring inner"></div>
+    <div class="ab"><b>A → B</b><small>same meaning</small></div>
+  </div>
+  <div class="badge">C1 · GRAMMAR LAB 001</div>
+  <h1 class="row"><span class="speak" data-audio="audio/001.mp3">The Art of <br><span class="accent">Paraphrasing</span></span></h1>
+  <p class="tagline row"><span class="speak" data-audio="audio/002.mp3">One meaning. More than one sentence.</span></p>
+  <p class="fa" dir="rtl" lang="fa">یک مفهوم، چند ساختار؛ بازنویسی دقیق و مستقل</p>
+  <p class="edition">BILINGUAL SELF-STUDY · DIGITAL REVIEW EDITION · 2026</p>
+</section>
+
+<!-- ===== 00 Welcome (page 2) ===== -->
+<section class="card" id="welcome">
+  <p class="kicker">00 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/003.mp3">Welcome to FINGERPRINT</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">پیشگفتار و راهنمای استفاده</p>
+
+  <p class="row"><span class="speak" data-audio="audio/004.mp3">Your English is your fingerprint. This series helps you understand how English works, practise it independently, and make informed choices that sound like you. There is rarely only one good way to express an idea.</span></p>
+  <p class="fa" dir="rtl" lang="fa">انگلیسیِ شما مانند اثر انگشت شماست. هدف این مجموعه این است که زبان را بهتر درک کنید، مستقل تمرین کنید و به&zwnj;تدریج شیوهٔ بیان خودتان را بسازید. قرار نیست فقط یک جملهٔ نمونه را حفظ کنید یا تصور کنید برای هر معنا تنها یک بیان درست وجود دارد.</p>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/005.mp3">How to use this package</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/006.mp3">Read each explanation, then try the examples before looking at the key. Write your own version first. Compare meaning, grammar and naturalness—not just matching words.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر توضیح را بخوانید و پیش از دیدن پاسخ&zwnj;نامه، خودتان تمرین را انجام دهید. ابتدا پاسخ خودتان را بنویسید. سپس معنا، دستور زبان و طبیعی&zwnj;بودن جمله را بررسی کنید؛ نه فقط شباهت کلمات را.</p>
+  </div>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/007.mp3">Listen to every English sentence. Every reuse activity prints the sentences you need directly below it.</span></p>
+    <p class="fa" dir="rtl" lang="fa">به همهٔ جمله&zwnj;های انگلیسی گوش دهید. هر تمرینی که از جمله&zwnj;های قبلی استفاده می&zwnj;کند، همهٔ جمله&zwnj;های لازم را دوباره در همان بخش در اختیارتان می&zwnj;گذارد.</p>
+  </div>
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/008.mp3">Our promise:</span></p>
+    <p class="row"><span class="speak" data-audio="audio/009.mp3">High challenge, high support. You make the choices; the explanations and answer key help you test them.</span></p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">2</span></footer>
+</section>
+
+<!-- ===== Contents (page 3) ===== -->
+<nav class="card" id="contents" aria-labelledby="contents-h">
+  <h3 class="contents-h row" id="contents-h"><span class="speak" data-audio="audio/010.mp3">Contents</span></h3>
+  <ol class="toc">
+    <li><a href="#s01">01 · The Core Idea</a></li>
+    <li><a href="#s02">02 · Change the Viewpoint</a></li>
+    <li><a href="#s03">03 · Verb ↔ Noun</a></li>
+    <li><a href="#s04">04 · Cause &amp; Contrast</a></li>
+    <li><a href="#s05">05 · Meaning Lab</a></li>
+    <li><a href="#s06">06 · Independent Reuse Lab</a></li>
+    <li><a href="#s07">07 · Transfer Test</a></li>
+    <li><a href="#s08">08 · Answer Key</a></li>
+    <li><a href="#s09">09 · Bilingual Glossary</a></li>
+    <li><a href="#s10">10 · Your English</a></li>
+  </ol>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">3</span></footer>
+</nav>
+
+<!-- ===== 01 The Core Idea (page 4) ===== -->
+<section class="card" id="s01">
+  <p class="kicker">01 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/011.mp3">The Core Idea</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">بازنویسی یعنی حفظ معنا، نه تعویض کلمه&zwnj;ها</p>
+
+  <p class="row"><span class="speak" data-audio="audio/012.mp3">Paraphrasing changes the form while protecting the original facts, degree, time, negation and logical relationships.</span></p>
+  <div class="example">
+    <p class="row">Original: <span class="speak" data-audio="audio/013.mp3">Brian is easily frightened.</span></p>
+    <p class="row">Version A: <span class="speak" data-audio="audio/014.mp3">It doesn’t take much to frighten Brian.</span></p>
+    <p class="row">Version B: <span class="speak" data-audio="audio/015.mp3">Frightening Brian requires little effort.</span></p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">هر سه جمله نشان می&zwnj;دهند که ترساندن برایان آسان است، اما زاویهٔ توجه و تأکیدشان دقیقاً یکسان نیست. بازنویسی موفق باید اطلاعات اصلی را حفظ کند؛ حتی اگر شکل دستوری جمله تغییر کند.</p>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/016.mp3">English and Persian do not always use the same structure</span></h3>
+  <p class="fa" dir="rtl" lang="fa">در فارسی می&zwnj;توان گفت «برایان زود می&zwnj;ترسد» یا «ترساندن برایان کار سختی نیست». در انگلیسی، ساختار زیر نیز طبیعی است:</p>
+  <div class="example">
+    <p class="row"><span class="speak" data-audio="audio/014.mp3">It doesn’t take much to frighten Brian.</span></p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">در این ساختار، واژهٔ آغازین به شخص یا شیء مشخصی اشاره نمی&zwnj;کند و فقط جایگاه دستوری فاعل را پر می&zwnj;کند. بنابراین لازم نیست آن را به&zwnj;زور به «آن» ترجمه کنیم.</p>
+
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/017.mp3">Meaning trap</span></p>
+    <p class="row">Original: <span class="speak" data-audio="audio/018.mp3">Brian sometimes gets startled.</span></p>
+    <p class="row">Candidate: <span class="speak" data-audio="audio/019.mp3">Brian is always terrified.</span></p>
+    <p class="fa" dir="rtl" lang="fa">این دو جمله هم&zwnj;معنا نیستند: «گاهی» به «همیشه» و «جا خوردن» به «وحشت&zwnj;زده شدن» تبدیل شده است.</p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">4</span></footer>
+</section>
+
+<!-- ===== 02 Change the Viewpoint (page 5) ===== -->
+<section class="card" id="s02">
+  <p class="kicker">02 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/020.mp3">Change the Viewpoint</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">معلوم و مجهول: جابه&zwnj;جایی توجه، نه حذف اطلاعات</p>
+
+  <div class="example">
+    <p class="row"><span class="speak" data-audio="audio/021.mp3">The loud noise startled Brian.</span></p>
+    <p class="row"><span class="speak" data-audio="audio/022.mp3">Brian was startled by the loud noise.</span></p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">در جملهٔ معلوم، «صدای بلند» انجام&zwnj;دهندهٔ عمل است. در جملهٔ مجهول، «برایان» در آغاز قرار می&zwnj;گیرد و توجه به فردی جلب می&zwnj;شود که واکنش را تجربه کرده است. با این حال، عامل ایجاد واکنش باید حفظ شود.</p>
+  <p class="row"><span class="speak" data-audio="audio/023.mp3">Form: be + past participle (+ by + agent).</span></p>
+  <p class="fa" dir="rtl" lang="fa">ترجمهٔ طبیعی فارسی الزاماً همان قالب دستوری انگلیسی را ندارد. هدف ما انتقال معناست، نه کپی&zwnj;کردن شکل جمله.</p>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/024.mp3">Practice A · Active → Passive</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/025.mp3">Rewrite each sentence in the passive. Keep the agent and tense.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را مجهول کنید. انجام&zwnj;دهندهٔ کار و زمان فعل را حفظ کنید.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">01</span><span class="speak" data-audio="audio/026.mp3">Mikey surprised his grandfather.</span></li>
+    <li class="row"><span class="num">02</span><span class="speak" data-audio="audio/027.mp3">The sudden whistle frightened the child.</span></li>
+    <li class="row"><span class="num">03</span><span class="speak" data-audio="audio/028.mp3">The noise interrupted Brian’s nap.</span></li>
+    <li class="row"><span class="num">04</span><span class="speak" data-audio="audio/029.mp3">Several viewers shared the video.</span></li>
+  </ol>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/030.mp3">Practice B · Passive → Active</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/031.mp3">Rewrite each sentence in the active. Keep the original facts.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را معلوم کنید. اطلاعات اصلی را تغییر ندهید.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">05</span><span class="speak" data-audio="audio/032.mp3">Brian was startled by a plastic spider.</span></li>
+    <li class="row"><span class="num">06</span><span class="speak" data-audio="audio/033.mp3">The video was uploaded by Mikey.</span></li>
+  </ol>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">5</span></footer>
+</section>
+
+<!-- ===== 03 Verb ↔ Noun (page 6) ===== -->
+<section class="card" id="s03">
+  <p class="kicker">03 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/034.mp3">Verb ↔ Noun</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">اسم&zwnj;سازی؛ تغییر شکل بدون افزودن ادعا</p>
+
+  <div class="example">
+    <p class="row"><span class="speak" data-audio="audio/035.mp3">Brian reacted quickly.</span></p>
+    <p class="row"><span class="speak" data-audio="audio/036.mp3">Brian’s reaction was quick.</span></p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">در نمونهٔ بالا، فعل به اسم تبدیل شده و قید با صفت بیان شده است. این تغییر می&zwnj;تواند مفید باشد، اما همیشه جمله را بهتر نمی&zwnj;کند. بازنویسی نباید بی&zwnj;دلیل رسمی، سنگین یا غیرطبیعی شود.</p>
+
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/017.mp3">Meaning trap</span></p>
+    <p class="row"><span class="speak" data-audio="audio/037.mp3">Mikey’s videos became popular.</span></p>
+    <p class="row"><span class="speak" data-audio="audio/038.mp3">The popularity of Mikey’s videos kept increasing.</span></p>
+    <p class="fa" dir="rtl" lang="fa">این دو جمله لزوماً هم&zwnj;معنا نیستند. محبوب&zwnj;شدن با ادامه&zwnj;داربودن افزایش محبوبیت تفاوت دارد.</p>
+  </div>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/039.mp3">Practice C · Change the word class</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/040.mp3">Rewrite each sentence using the given opening. For item 9, name the affected group: people.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را با عبارت آغازین داده&zwnj;شده بازنویسی کنید. در شمارهٔ ۹، مشخص کنید چه کسانی دچار سردرگمی شدند.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">07</span><span class="speak" data-audio="audio/041.mp3">The audience reacted enthusiastically.</span><span class="cue">Begin: The audience’s reaction ...</span></li>
+    <li class="row"><span class="num">08</span><span class="speak" data-audio="audio/042.mp3">Brian responded calmly.</span><span class="cue">Begin: Brian’s response ...</span></li>
+    <li class="row"><span class="num">09</span><span class="speak" data-audio="audio/043.mp3">The sudden noise caused confusion.</span><span class="cue">Begin: The sudden noise confused ...</span></li>
+    <li class="row"><span class="num">10</span><span class="speak" data-audio="audio/044.mp3">The teacher explained the rule clearly.</span><span class="cue">Begin: The teacher’s explanation ...</span></li>
+  </ol>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">6</span></footer>
+</section>
+
+<!-- ===== 04 Cause & Contrast (page 7) ===== -->
+<section class="card" id="s04">
+  <p class="kicker">04 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/045.mp3">Cause &amp; Contrast</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">رابطهٔ منطقی را حفظ کنید</p>
+
+  <div class="example">
+    <p class="row"><span class="speak" data-audio="audio/046.mp3">Although Brian was frightened, he laughed afterwards.</span></p>
+    <p class="row"><span class="speak" data-audio="audio/047.mp3">Despite being frightened, Brian laughed afterwards.</span></p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">هر دو جمله تضادِ خلاف انتظار را بیان می&zwnj;کنند. با این حال، ساختار بعد از رابط&zwnj;ها متفاوت است. پس از رابطِ نخست معمولاً جمله&zwnj;وارهٔ کامل می&zwnj;آید؛ پس از رابط دوم، اسم یا ساختار فعلیِ مناسب به کار می&zwnj;رود.</p>
+  <div class="example">
+    <p>Although Brian was frightened, ...</p>
+    <p>Despite being frightened, ...</p>
+  </div>
+  <p class="fa" dir="rtl" lang="fa">تبدیل «با اینکه» به «چون» معنای رابطه را عوض می&zwnj;کند. هنگام تغییر رابط&zwnj;ها، علت، نتیجه و تضاد را با هم اشتباه نگیرید.</p>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/048.mp3">Practice D · Preserve the relationship</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/049.mp3">Rewrite each sentence using the required opening. Keep cause, result or contrast unchanged.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را با عبارت خواسته&zwnj;شده آغاز کنید. رابطهٔ علت، نتیجه یا تضاد را تغییر ندهید.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">11</span><span class="speak" data-audio="audio/050.mp3">Although the prank was simple, it worked.</span><span class="cue">Begin: Despite ...</span></li>
+    <li class="row"><span class="num">12</span><span class="speak" data-audio="audio/051.mp3">Because the whistle was loud, Brian woke up.</span><span class="cue">Begin: Because of ...</span></li>
+    <li class="row"><span class="num">13</span><span class="speak" data-audio="audio/052.mp3">Despite feeling nervous, she gave the presentation.</span><span class="cue">Begin: Although ...</span></li>
+    <li class="row"><span class="num">14</span><span class="speak" data-audio="audio/053.mp3">The room was dark, so the children felt uneasy.</span><span class="cue">Begin: As a result of ...</span></li>
+  </ol>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">7</span></footer>
+</section>
+
+<!-- ===== 05 Meaning Lab (page 8) ===== -->
+<section class="card" id="s05">
+  <p class="kicker">05 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/054.mp3">Meaning Lab</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">آیا جملهٔ جدید واقعاً همان پیام را می&zwnj;رساند؟</p>
+
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/055.mp3">For items 15–19, choose F (faithful), M (meaning changed), or I (important information missing). Explain your choice.</span></p>
+    <p class="fa" dir="rtl" lang="fa">برای شماره&zwnj;های ۱۵ تا ۱۹، یکی از این سه گزینه را انتخاب کنید: حفظ معنا، تغییر معنا، یا حذف اطلاعات مهم. سپس دلیل انتخابتان را توضیح دهید.</p>
+  </div>
+  <ol class="items">
+    <li><span class="num">15</span><div class="lines">
+      <p class="row">Original: <span class="speak" data-audio="audio/056.mp3">Some viewers laughed after the scare.</span></p>
+      <p class="row">Candidate: <span class="speak" data-audio="audio/057.mp3">All viewers laughed after the scare.</span></p></div></li>
+    <li><span class="num">16</span><div class="lines">
+      <p class="row">Original: <span class="speak" data-audio="audio/058.mp3">Mikey posted the clip yesterday.</span></p>
+      <p class="row">Candidate: <span class="speak" data-audio="audio/059.mp3">The clip was posted by Mikey yesterday.</span></p></div></li>
+    <li><span class="num">17</span><div class="lines">
+      <p class="row">Original: <span class="speak" data-audio="audio/060.mp3">The noise might frighten Brian.</span></p>
+      <p class="row">Candidate: <span class="speak" data-audio="audio/061.mp3">The noise will frighten Brian.</span></p></div></li>
+    <li><span class="num">18</span><div class="lines">
+      <p class="row">Original: <span class="speak" data-audio="audio/062.mp3">Although she was tired, she continued working.</span></p>
+      <p class="row">Candidate: <span class="speak" data-audio="audio/063.mp3">She continued working despite her tiredness.</span></p></div></li>
+    <li><span class="num">19</span><div class="lines">
+      <p class="row">Original: <span class="speak" data-audio="audio/064.mp3">Mikey showed Brian the video.</span></p>
+      <p class="row">Candidate: <span class="speak" data-audio="audio/065.mp3">Brian was shown the video.</span></p></div></li>
+  </ol>
+
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/066.mp3">Five meaning guards</span></p>
+    <p class="fa" dir="rtl" lang="fa">مراقب کمیت، زمان، میزان قطعیت، رابطهٔ منطقی و اطلاعات مربوط به اشخاص باشید. جملهٔ جدید ممکن است از نظر دستوری درست باشد، اما بازنویسی وفاداری نباشد.</p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">8</span></footer>
+</section>
+
+<!-- ===== 06 Independent Reuse Lab (pages 9–10) ===== -->
+<section class="card" id="s06">
+  <p class="kicker">06 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/067.mp3">Independent Reuse Lab</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">تمرین دوباره، بدون ورق&zwnj;زدن به عقب</p>
+
+  <p class="row"><span class="speak" data-audio="audio/068.mp3">All the source sentences are reproduced here. You do not need to find earlier pages. This is independent practice.</span></p>
+  <p class="fa" dir="rtl" lang="fa">تمام جمله&zwnj;های موردنیاز همین&zwnj;جا دوباره چاپ شده&zwnj;اند. لازم نیست به صفحه&zwnj;های قبلی برگردید. این یک تمرین مستقل است.</p>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/069.mp3">Round 1 · Accurate transformation</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/070.mp3">Rewrite each sentence using the indicated transformation. Work slowly and check meaning.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را با روش مشخص&zwnj;شده بازنویسی کنید. با دقت پیش بروید و معنا را حفظ کنید.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">01</span><span class="speak" data-audio="audio/026.mp3">Mikey surprised his grandfather.</span><span class="cue">Active → passive</span></li>
+    <li class="row"><span class="num">02</span><span class="speak" data-audio="audio/027.mp3">The sudden whistle frightened the child.</span><span class="cue">Active → passive</span></li>
+    <li class="row"><span class="num">03</span><span class="speak" data-audio="audio/028.mp3">The noise interrupted Brian’s nap.</span><span class="cue">Active → passive</span></li>
+    <li class="row"><span class="num">04</span><span class="speak" data-audio="audio/029.mp3">Several viewers shared the video.</span><span class="cue">Active → passive</span></li>
+    <li class="row"><span class="num">05</span><span class="speak" data-audio="audio/032.mp3">Brian was startled by a plastic spider.</span><span class="cue">Passive → active</span></li>
+    <li class="row"><span class="num">06</span><span class="speak" data-audio="audio/033.mp3">The video was uploaded by Mikey.</span><span class="cue">Passive → active</span></li>
+    <li class="row"><span class="num">07</span><span class="speak" data-audio="audio/041.mp3">The audience reacted enthusiastically.</span><span class="cue">Verb ↔ noun</span></li>
+    <li class="row"><span class="num">08</span><span class="speak" data-audio="audio/042.mp3">Brian responded calmly.</span><span class="cue">Verb ↔ noun</span></li>
+    <li class="row"><span class="num">09</span><span class="speak" data-audio="audio/043.mp3">The sudden noise caused confusion.</span><span class="cue">Verb ↔ noun</span></li>
+    <li class="row"><span class="num">10</span><span class="speak" data-audio="audio/044.mp3">The teacher explained the rule clearly.</span><span class="cue">Verb ↔ noun</span></li>
+    <li class="row"><span class="num">11</span><span class="speak" data-audio="audio/050.mp3">Although the prank was simple, it worked.</span><span class="cue">Preserve the logical relationship</span></li>
+    <li class="row"><span class="num">12</span><span class="speak" data-audio="audio/051.mp3">Because the whistle was loud, Brian woke up.</span><span class="cue">Preserve the logical relationship</span></li>
+    <li class="row"><span class="num">13</span><span class="speak" data-audio="audio/052.mp3">Despite feeling nervous, she gave the presentation.</span><span class="cue">Preserve the logical relationship</span></li>
+    <li class="row"><span class="num">14</span><span class="speak" data-audio="audio/053.mp3">The room was dark, so the children felt uneasy.</span><span class="cue">Preserve the logical relationship</span></li>
+  </ol>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/071.mp3">Round 2 · Independent choices</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/072.mp3">Try a second, different paraphrase for each sentence. If a different structure changes the meaning, explain why.</span></p>
+    <p class="fa" dir="rtl" lang="fa">برای هر جمله یک بازنویسی دوم و متفاوت بسازید. اگر تغییر ساختار معنا را عوض می&zwnj;کند، توضیح دهید چرا.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">01</span><span class="speak" data-audio="audio/026.mp3">Mikey surprised his grandfather.</span></li>
+    <li class="row"><span class="num">02</span><span class="speak" data-audio="audio/027.mp3">The sudden whistle frightened the child.</span></li>
+    <li class="row"><span class="num">03</span><span class="speak" data-audio="audio/028.mp3">The noise interrupted Brian’s nap.</span></li>
+    <li class="row"><span class="num">04</span><span class="speak" data-audio="audio/029.mp3">Several viewers shared the video.</span></li>
+    <li class="row"><span class="num">05</span><span class="speak" data-audio="audio/032.mp3">Brian was startled by a plastic spider.</span></li>
+    <li class="row"><span class="num">06</span><span class="speak" data-audio="audio/033.mp3">The video was uploaded by Mikey.</span></li>
+    <li class="row"><span class="num">07</span><span class="speak" data-audio="audio/041.mp3">The audience reacted enthusiastically.</span></li>
+    <li class="row"><span class="num">08</span><span class="speak" data-audio="audio/042.mp3">Brian responded calmly.</span></li>
+    <li class="row"><span class="num">09</span><span class="speak" data-audio="audio/043.mp3">The sudden noise caused confusion.</span></li>
+    <li class="row"><span class="num">10</span><span class="speak" data-audio="audio/044.mp3">The teacher explained the rule clearly.</span></li>
+    <li class="row"><span class="num">11</span><span class="speak" data-audio="audio/050.mp3">Although the prank was simple, it worked.</span></li>
+    <li class="row"><span class="num">12</span><span class="speak" data-audio="audio/051.mp3">Because the whistle was loud, Brian woke up.</span></li>
+    <li class="row"><span class="num">13</span><span class="speak" data-audio="audio/052.mp3">Despite feeling nervous, she gave the presentation.</span></li>
+    <li class="row"><span class="num">14</span><span class="speak" data-audio="audio/053.mp3">The room was dark, so the children felt uneasy.</span></li>
+  </ol>
+
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/073.mp3">Choice matters</span></p>
+    <p class="fa" dir="rtl" lang="fa">برای بعضی جمله&zwnj;ها چند پاسخ قابل&zwnj;قبول وجود دارد. لازم نیست پاسخ شما دقیقاً با پاسخ&zwnj;نامه یکسان باشد؛ باید بتوانید از معنا و طبیعی&zwnj;بودن آن دفاع کنید.</p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">9–10</span></footer>
+</section>
+
+<!-- ===== 07 Transfer Test (page 11) ===== -->
+<section class="card" id="s07">
+  <p class="kicker">07 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/074.mp3">Transfer Test</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">کاربرد مهارت در موقعیت&zwnj;های تازه</p>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/075.mp3">Independent challenge · Two solutions</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/076.mp3">Make two different grammatical paraphrases. Then explain in Persian what changed and what stayed the same.</span></p>
+    <p class="fa" dir="rtl" lang="fa">دو بازنویسی با ساختارهای متفاوت بسازید. سپس به فارسی توضیح دهید چه چیزی تغییر کرد و چه چیزی ثابت ماند.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">20</span><span class="speak" data-audio="audio/077.mp3">Even though the explanation was brief, the students understood the concept.</span></li>
+  </ol>
+
+  <h3 class="h-teal row"><span class="speak" data-audio="audio/078.mp3">New situations</span></h3>
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/079.mp3">Rewrite each sentence using the cue. Do not change the facts.</span></p>
+    <p class="fa" dir="rtl" lang="fa">هر جمله را با توجه به راهنما بازنویسی کنید. اطلاعات اصلی را تغییر ندهید.</p>
+  </div>
+  <ol class="items">
+    <li class="row"><span class="num">21</span><span class="speak" data-audio="audio/080.mp3">The university rejected the application because it was incomplete.</span><span class="cue">Begin: Because of ...</span></li>
+    <li class="row"><span class="num">22</span><span class="speak" data-audio="audio/081.mp3">Although the train was delayed, we arrived on time.</span><span class="cue">Begin: Despite ...</span></li>
+    <li class="row"><span class="num">23</span><span class="speak" data-audio="audio/082.mp3">The committee approved the proposal.</span><span class="cue">Use passive; keep the agent.</span></li>
+    <li class="row"><span class="num">24</span><span class="speak" data-audio="audio/083.mp3">The lecturer explained the procedure clearly.</span><span class="cue">Use explanation as a noun.</span></li>
+  </ol>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">11</span></footer>
+</section>
+
+<!-- ===== 08 Answer Key (pages 12–13) ===== -->
+<section class="card" id="s08">
+  <p class="kicker">08 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/084.mp3">Answer Key</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">پاسخ&zwnj;نامه و راهنمای خودارزیابی</p>
+
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/085.mp3">Compare your work with these models. A different answer may also be valid if it follows the task and preserves the meaning.</span></p>
+    <p class="fa" dir="rtl" lang="fa">پاسخ خودتان را با نمونه&zwnj;ها مقایسه کنید. اگر جملهٔ شما متفاوت است، فوراً آن را غلط ندانید؛ ابتدا بررسی کنید که دستور تمرین را رعایت کرده و معنا را حفظ کرده&zwnj;اید یا نه.</p>
+  </div>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/086.mp3">A &amp; B · Viewpoint</span></h3>
+  <ol class="items">
+    <li class="row"><span class="num">01</span><span class="speak" data-audio="audio/087.mp3">His grandfather was surprised by Mikey.</span></li>
+    <li class="row"><span class="num">02</span><span class="speak" data-audio="audio/088.mp3">The child was frightened by the sudden whistle.</span></li>
+    <li class="row"><span class="num">03</span><span class="speak" data-audio="audio/089.mp3">Brian’s nap was interrupted by the noise.</span></li>
+    <li class="row"><span class="num">04</span><span class="speak" data-audio="audio/090.mp3">The video was shared by several viewers.</span></li>
+    <li class="row"><span class="num">05</span><span class="speak" data-audio="audio/091.mp3">A plastic spider startled Brian.</span></li>
+    <li class="row"><span class="num">06</span><span class="speak" data-audio="audio/092.mp3">Mikey uploaded the video.</span></li>
+  </ol>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/093.mp3">C · Word class</span></h3>
+  <ol class="items">
+    <li class="row"><span class="num">07</span><span class="speak" data-audio="audio/094.mp3">The audience’s reaction was enthusiastic.</span></li>
+    <li class="row"><span class="num">08</span><span class="speak" data-audio="audio/095.mp3">Brian’s response was calm.</span></li>
+    <li class="row"><span class="num">09</span><span class="speak" data-audio="audio/096.mp3">The sudden noise confused people.</span></li>
+    <li class="row"><span class="num">10</span><span class="speak" data-audio="audio/097.mp3">The teacher’s explanation of the rule was clear.</span></li>
+  </ol>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/098.mp3">D · Logic</span></h3>
+  <ol class="items">
+    <li class="row"><span class="num">11</span><span class="speak" data-audio="audio/099.mp3">Despite its simplicity, the prank worked.</span></li>
+    <li class="row"><span class="num">12</span><span class="speak" data-audio="audio/100.mp3">Because of the loud whistle, Brian woke up.</span></li>
+    <li class="row"><span class="num">13</span><span class="speak" data-audio="audio/101.mp3">Although she felt nervous, she gave the presentation.</span></li>
+    <li class="row"><span class="num">14</span><span class="speak" data-audio="audio/102.mp3">As a result of the darkness in the room, the children felt uneasy.</span></li>
+  </ol>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/103.mp3">Transfer</span></h3>
+  <ol class="items">
+    <li class="row"><span class="num">21</span><span class="speak" data-audio="audio/104.mp3">Because of its incompleteness, the university rejected the application.</span></li>
+    <li class="row"><span class="num">22</span><span class="speak" data-audio="audio/105.mp3">Despite the train’s delay, we arrived on time.</span></li>
+    <li class="row"><span class="num">23</span><span class="speak" data-audio="audio/106.mp3">The proposal was approved by the committee.</span></li>
+    <li class="row"><span class="num">24</span><span class="speak" data-audio="audio/107.mp3">The lecturer’s explanation of the procedure was clear.</span></li>
+  </ol>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/054.mp3">Meaning Lab</span></h3>
+  <ol class="items">
+    <li class="row"><span class="num">15</span><span class="speak" data-audio="audio/108.mp3">M — some became all; quantity changed.</span></li>
+    <li class="row"><span class="num">16</span><span class="speak" data-audio="audio/109.mp3">F — agent, event and time are preserved.</span></li>
+    <li class="row"><span class="num">17</span><span class="speak" data-audio="audio/110.mp3">M — might became will; possibility changed to certainty.</span></li>
+    <li class="row"><span class="num">18</span><span class="speak" data-audio="audio/111.mp3">F — contrast and event are preserved.</span></li>
+    <li class="row"><span class="num">19</span><span class="speak" data-audio="audio/112.mp3">I — Mikey, the person who showed the video, was omitted.</span></li>
+  </ol>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/113.mp3">Open challenge · Item 20</span></h3>
+  <p class="row">Model A: <span class="speak" data-audio="audio/114.mp3">Despite the brevity of the explanation, the students understood the concept.</span></p>
+  <p class="row">Model B: <span class="speak" data-audio="audio/115.mp3">The students understood the concept despite the brief explanation.</span></p>
+  <p class="fa" dir="rtl" lang="fa">در هر دو پاسخ، کوتاه&zwnj;بودن توضیح و فهمیدن مفهوم حفظ شده است. ساختار و ترتیب بیان تغییر کرده&zwnj;اند. پاسخ&zwnj;های دیگر نیز ممکن است درست باشند.</p>
+
+  <h3 class="h-purple row"><span class="speak" data-audio="audio/116.mp3">Reuse Lab · Rounds 1 &amp; 2</span></h3>
+  <p class="fa" dir="rtl" lang="fa">در دور اول می&zwnj;توانید از پاسخ&zwnj;های شمارهٔ ۱ تا ۱۴ در همین پاسخ&zwnj;نامه استفاده کنید. در دور دوم، یک پاسخ ثابت و یگانه وجود ندارد. هر جمله را با چهار معیار بررسی کنید: درستی دستوری، طبیعی&zwnj;بودن، حفظ معنا و رعایت دستور تمرین.</p>
+
+  <div class="callout">
+    <p class="callout-title row"><span class="speak" data-audio="audio/117.mp3">Task compliance ≠ meaning preservation</span></p>
+    <p class="row"><span class="speak" data-audio="audio/118.mp3">“The application was rejected because it was incomplete” preserves the meaning of item 21, but does not follow its required “Because of ...” opening.</span></p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">12–13</span></footer>
+</section>
+
+<!-- ===== 09 Bilingual Glossary (pages 14–15) ===== -->
+<section class="card" id="s09">
+  <p class="kicker">09 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/119.mp3">Bilingual Glossary</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">واژه&zwnj;نامهٔ انگلیسی، آوانویسی و معنی فارسی</p>
+
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/120.mp3">This C1 glossary prioritises useful B2-and-above vocabulary and includes some easier expressions that may be confusing in context. IPA follows a broadly British English convention.</span></p>
+    <p class="fa" dir="rtl" lang="fa">این واژه&zwnj;نامه برای سطح سی&zwnj;یک طراحی شده است. بیشتر واژه&zwnj;ها و عبارت&zwnj;های سطح بی&zwnj;دو و بالاتر را پوشش می&zwnj;دهد، اما چند عبارت ساده&zwnj;تر و مهم نیز در آن آمده است. آوانویسی&zwnj;ها عمدتاً بر پایهٔ تلفظ بریتانیایی هستند.</p>
+  </div>
+
+  <div class="table-wrap">
+  <table class="glossary">
+    <thead><tr><th scope="col">English</th><th scope="col">IPA</th><th scope="col" class="fa" lang="fa" dir="rtl">معنی فارسی</th></tr></thead>
+    <tbody>
+      <tr><td class="row"><span class="speak" data-audio="audio/121.mp3">agent</span></td><td class="ipa">/ˈeɪdʒənt/</td><td class="fa" lang="fa" dir="rtl">انجام&zwnj;دهندهٔ کار؛ عامل</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/122.mp3">application</span></td><td class="ipa">/ˌæplɪˈkeɪʃən/</td><td class="fa" lang="fa" dir="rtl">درخواست؛ تقاضانامه</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/123.mp3">brevity</span></td><td class="ipa">/ˈbrevəti/</td><td class="fa" lang="fa" dir="rtl">کوتاهی؛ ایجاز</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/124.mp3">candidate</span></td><td class="ipa">/ˈkændɪdət/</td><td class="fa" lang="fa" dir="rtl">گزینهٔ پیشنهادی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/125.mp3">certainty</span></td><td class="ipa">/ˈsɜːtənti/</td><td class="fa" lang="fa" dir="rtl">قطعیت</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/126.mp3">clause</span></td><td class="ipa">/klɔːz/</td><td class="fa" lang="fa" dir="rtl">جمله&zwnj;واره</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/127.mp3">compelling</span></td><td class="ipa">/kəmˈpelɪŋ/</td><td class="fa" lang="fa" dir="rtl">قانع&zwnj;کننده؛ گیرا</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/128.mp3">contrast</span></td><td class="ipa">/ˈkɒntrɑːst/</td><td class="fa" lang="fa" dir="rtl">تضاد</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/129.mp3">defensible</span></td><td class="ipa">/dɪˈfensəbl/</td><td class="fa" lang="fa" dir="rtl">قابل دفاع</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/130.mp3">despite</span></td><td class="ipa">/dɪˈspaɪt/</td><td class="fa" lang="fa" dir="rtl">با وجودِ</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/131.mp3">enthusiastically</span></td><td class="ipa">/ɪnˌθjuːziˈæstɪkli/</td><td class="fa" lang="fa" dir="rtl">با اشتیاق</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/132.mp3">faithful</span></td><td class="ipa">/ˈfeɪθfəl/</td><td class="fa" lang="fa" dir="rtl">وفادار به معنای اصلی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/133.mp3">frightened</span></td><td class="ipa">/ˈfraɪtənd/</td><td class="fa" lang="fa" dir="rtl">ترسیده</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/134.mp3">incompleteness</span></td><td class="ipa">/ˌɪnkəmˈpliːtnəs/</td><td class="fa" lang="fa" dir="rtl">ناقص&zwnj;بودن</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/135.mp3">logical relationship</span></td><td class="ipa">/ˈlɒdʒɪkəl rɪˈleɪʃənʃɪp/</td><td class="fa" lang="fa" dir="rtl">رابطهٔ منطقی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/136.mp3">nominalisation</span></td><td class="ipa">/ˌnɒmɪnəlaɪˈzeɪʃən/</td><td class="fa" lang="fa" dir="rtl">اسم&zwnj;سازی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/137.mp3">paraphrase</span></td><td class="ipa">/ˈpærəfreɪz/</td><td class="fa" lang="fa" dir="rtl">بازنویسی با حفظ معنا</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/138.mp3">past participle</span></td><td class="ipa">/ˌpɑːst pɑːˈtɪsɪpl/</td><td class="fa" lang="fa" dir="rtl">شکل سوم فعل</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/139.mp3">preserve</span></td><td class="ipa">/prɪˈzɜːv/</td><td class="fa" lang="fa" dir="rtl">حفظ&zwnj;کردن</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/140.mp3">proposal</span></td><td class="ipa">/prəˈpəʊzəl/</td><td class="fa" lang="fa" dir="rtl">پیشنهاد رسمی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/141.mp3">reaction</span></td><td class="ipa">/riˈækʃən/</td><td class="fa" lang="fa" dir="rtl">واکنش</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/142.mp3">startle</span></td><td class="ipa">/ˈstɑːtl/</td><td class="fa" lang="fa" dir="rtl">جا خوردن؛ ناگهان ترساندن</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/143.mp3">transformation</span></td><td class="ipa">/ˌtrænsfəˈmeɪʃən/</td><td class="fa" lang="fa" dir="rtl">تغییر ساختار</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/144.mp3">underlying meaning</span></td><td class="ipa">/ˌʌndəˈlaɪɪŋ ˈmiːnɪŋ/</td><td class="fa" lang="fa" dir="rtl">معنای زیربنایی</td></tr>
+      <tr><td class="row"><span class="speak" data-audio="audio/145.mp3">viewpoint</span></td><td class="ipa">/ˈvjuːpɔɪnt/</td><td class="fa" lang="fa" dir="rtl">زاویهٔ دید</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">14–15</span></footer>
+</section>
+
+<!-- ===== 10 Your English (page 16) ===== -->
+<section class="card" id="s10">
+  <p class="kicker">10 / FINGERPRINT C1</p>
+  <h2 class="title row"><span class="speak" data-audio="audio/146.mp3">Your English</span></h2>
+  <p class="subtitle fa" dir="rtl" lang="fa">ارزیابی مستقل و گام بعدی</p>
+
+  <div class="instr">
+    <p class="row"><span class="speak" data-audio="audio/147.mp3">Choose three new sentences from your own reading or life. Write two paraphrases for each. Explain which one you prefer and why.</span></p>
+    <p class="fa" dir="rtl" lang="fa">سه جملهٔ تازه از زندگی، مطالعه یا تجربه&zwnj;های خودتان انتخاب کنید. برای هر جمله دو بازنویسی بسازید و توضیح دهید کدام را ترجیح می&zwnj;دهید و چرا.</p>
+  </div>
+
+  <ul class="checklist">
+    <li class="row"><span class="box" aria-hidden="true">□</span> <span class="speak" data-audio="audio/148.mp3">I can change active and passive without losing important agents.</span></li>
+    <li class="row"><span class="box" aria-hidden="true">□</span> <span class="speak" data-audio="audio/149.mp3">I can change a verb-based expression into a natural noun phrase.</span></li>
+    <li class="row"><span class="box" aria-hidden="true">□</span> <span class="speak" data-audio="audio/150.mp3">I can preserve cause, contrast, time, quantity and certainty.</span></li>
+    <li class="row"><span class="box" aria-hidden="true">□</span> <span class="speak" data-audio="audio/151.mp3">I can produce more than one defensible paraphrase.</span></li>
+    <li class="row"><span class="box" aria-hidden="true">□</span> <span class="speak" data-audio="audio/152.mp3">I can explain why my version is faithful and natural.</span></li>
+  </ul>
+
+  <div class="motto">
+    <p class="row"><span class="speak" data-audio="audio/153.mp3">Understanding gives you control.</span></p>
+    <p class="row"><span class="speak" data-audio="audio/154.mp3">Practice gives you access.</span></p>
+    <p class="row"><strong><span class="speak" data-audio="audio/155.mp3">Choice gives you a voice.</span></strong></p>
+  </div>
+
+  <div class="note">
+    <h3 class="h-purple row"><span class="speak" data-audio="audio/156.mp3">Source and editorial note</span></h3>
+    <p class="row"><span class="speak" data-audio="audio/157.mp3">This C1 self-study lesson is an original grammar-focused adaptation inspired by the context of Coursebook Unit 6.4, “Jump Scare,” pp. 60–61, and the earlier teaching resource “Scaring Grandpa Brian! – Learning to Rephrase Naturally.” It is not a reproduction of the coursebook writing sequence.</span></p>
+    <p class="fa" dir="rtl" lang="fa">این بسته برای یادگیری مستقل طراحی شده است. پاسخ&zwnj;های نمونه تنها راه&zwnj;حل&zwnj;های ممکن نیستند. موفقیت واقعی زمانی روشن می&zwnj;شود که بتوانید مهارت بازنویسی را در جمله&zwnj;های تازه و ارتباط واقعی به کار ببرید.</p>
+  </div>
+  <footer class="card-foot"><span>LINGUAPRINT / FINGERPRINT · C1</span><span class="pg">16</span></footer>
+</section>
+
+</main>
+
+<script>
+/* Audio player: one shared Audio object, no text-to-speech.
+   Every element with class "speak" and data-audio="audio/NNN.mp3" gets a round play button
+   at the start of its row. Remove the class "speak" and the button disappears. */
+(function () {
+  "use strict";
+  var audio = new Audio();
+  audio.preload = "none";
+  var current = null;          // row element currently loaded
+  var currentSrc = "";
+  var reported = false;        // avoid reporting the same error twice
+  var SPEEDS = ["0.75", "1", "1.25"];
+  var STORE = "fingerprint-c1-speed";
+
+  var nowEl = document.getElementById("now");
+  var pauseBtn = document.getElementById("pauseBtn");
+  var stopBtn = document.getElementById("stopBtn");
+  var speedSel = document.getElementById("speed");
+  var errBox = document.getElementById("error");
+  var errText = document.getElementById("errorText");
+
+  var speed = "1";
+  try { var saved = localStorage.getItem(STORE); if (SPEEDS.indexOf(saved) !== -1) speed = saved; } catch (e) {}
+  speedSel.value = speed;
+
+  var ICON = '<svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>' +
+             '<svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></svg>';
+
+  function rowOf(el) { return el.closest(".row") || el.parentElement; }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".speak"), function (el) {
+    var row = rowOf(el);
+    if (!row || row.querySelector(":scope > .play")) return;   // one button per row
+    var src = el.getAttribute("data-audio");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "play";
+    b.setAttribute("data-src", src);
+    b.setAttribute("aria-label", "Play: " + el.textContent.replace(/\s+/g, " ").trim());
+    b.innerHTML = ICON;
+    b.addEventListener("click", function () { toggle(row, src, el); });
+    row.insertBefore(b, row.firstChild);
+  });
+
+  function setUI() {
+    var active = !!current;
+    pauseBtn.disabled = !active;
+    stopBtn.disabled = !active;
+    pauseBtn.textContent = active && audio.paused ? "Resume" : "Pause";
+    if (current) current.classList.toggle("paused", audio.paused);
+  }
+
+  function clearRow() {
+    if (current) current.classList.remove("playing", "paused");
+  }
+
+  function stop() {
+    audio.pause();
+    clearRow();
+    current = null; currentSrc = "";
+    audio.removeAttribute("src");
+    nowEl.textContent = "";
+    setUI();
+  }
+
+  function start() {
+    audio.defaultPlaybackRate = +speed;
+    audio.playbackRate = +speed;
+    var p = audio.play();
+    if (p && p.catch) p.catch(function (err) {
+      if (err && err.name === "AbortError") return;           // a newer click replaced this one
+      if (err && err.name === "NotAllowedError") { showError("The browser blocked playback. Click the play button again."); return; }
+      explain(currentSrc);
+    });
+  }
+
+  function toggle(row, src, el) {
+    hideError();
+    if (current === row && currentSrc === src) {
+      if (audio.paused) start(); else audio.pause();
+      setUI();
+      return;
+    }
+    clearRow();
+    current = row; currentSrc = src; reported = false;
+    row.classList.add("playing");
+    nowEl.textContent = "▶ " + el.textContent.replace(/\s+/g, " ").trim();
+    audio.src = src;
+    start();
+    setUI();
+  }
+
+  audio.addEventListener("ended", function () { stop(); });
+  audio.addEventListener("pause", setUI);
+  audio.addEventListener("play", setUI);
+  audio.addEventListener("error", function () { if (currentSrc) explain(currentSrc); });
+
+  pauseBtn.addEventListener("click", function () {
+    if (!current) return;
+    if (audio.paused) start(); else audio.pause();
+    setUI();
+  });
+  stopBtn.addEventListener("click", stop);
+  speedSel.addEventListener("change", function () {
+    speed = speedSel.value;
+    audio.defaultPlaybackRate = +speed;
+    audio.playbackRate = +speed;
+    try { localStorage.setItem(STORE, speed); } catch (e) {}
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" || e.key === "Esc") { stop(); hideError(); }
+  });
+
+  /* Tell a missing file (404) apart from a file that exists but cannot be played. */
+  function explain(src) {
+    if (reported || !src) return;
+    reported = true;
+    var failedRow = current;
+    stop();
+    if (failedRow) failedRow.classList.remove("playing");
+    if (!window.fetch) { showError("Could not play " + src + "."); return; }
+    fetch(src, { cache: "no-store" }).then(function (r) {
+      if (r.status === 404) showError("Audio file not found (404): " + src);
+      else if (!r.ok) showError("Audio file could not be loaded (HTTP " + r.status + "): " + src);
+      else showError("The file " + src + " exists, but this browser cannot play it (it may be damaged or not a real MP3).");
+    }).catch(function () {
+      if (location.protocol === "file:")
+        showError("Could not play " + src + ". Check that this file is in the audio folder and is a real MP3. " +
+                  "(The page is open as a local file, so the browser cannot tell a missing file from a damaged one.)");
+      else showError("Could not reach " + src + " (network error). Check your connection and try again.");
+    });
+  }
+  function showError(msg) { errText.textContent = msg; errBox.hidden = false; }
+  function hideError() { errBox.hidden = true; }
+  document.getElementById("errorClose").addEventListener("click", hideError);
+
+  setUI();
+})();
+</script>
+</body>
+</html>
