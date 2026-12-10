@@ -53,7 +53,12 @@ body {
 .brand span { color: var(--teal); }
 .toplink { font-size: 13px; color: var(--purple); text-decoration: none; font-weight: 700; }
 .toplink:hover, .brand:hover { text-decoration: underline; }
-.now { flex: 1 1 120px; min-width: 0; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.toplink.dl { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+  border: 1.5px solid var(--purple); border-radius: 999px; padding: 3px 11px; min-height: 28px; }
+.toplink.dl svg { width: 12px; height: 12px; flex: 0 0 12px; }
+.toplink.dl:hover { background: var(--example-bg); text-decoration: none; }
+@media print { .topbar { display: none; } }
+.now { flex: 1 1 0; min-width: 0; font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .controls { display: flex; align-items: center; gap: 6px; }
 .ctrl {
   font: inherit; font-size: 13px; font-weight: 700;
@@ -277,6 +282,9 @@ p.row > .play, .checklist li.row > .play { position: absolute; left: 0; top: -2p
   .rings { left: 0; margin-bottom: 40px; }
   .topbar-inner { padding: 8px 10px; gap: 6px 8px; }
   .now { order: 5; flex-basis: 100%; }
+  .now:empty { display: none; }
+  .brand { font-size: 11px; letter-spacing: .06em; }
+  .toplink.dl { padding: 2px 9px; min-height: 26px; }
   .card-foot { margin-top: 28px; }
   /* Glossary: stack each entry (word + IPA, then Persian) instead of side-scrolling */
   .glossary, .glossary thead, .glossary tbody { display: block; }
@@ -288,6 +296,9 @@ p.row > .play, .checklist li.row > .play { position: absolute; left: 0; top: -2p
   .glossary th.fa { grid-column: 1 / -1; padding-top: 0; }
   .glossary td.ipa, .glossary th:nth-child(2) { text-align: right; }
   .cover p.row > .play, .motto p.row > .play { margin-left: 0; }
+}
+@media (max-width: 480px) {
+  .toplink.dl .dl-long { display: none; }
 }
 @media (max-width: 380px) {
   .items .cue { margin-left: 34px; }

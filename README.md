@@ -5,6 +5,8 @@ A bilingual (English / Persian) self-study lesson for **C1** learners on **parap
 
 ### ▶ Live site: **https://englishwithmohy.github.io/Paraphrasing/**
 
+📄 **Printable PDF:** use **Download PDF** at the top of the site, or [download it here](The_Art_of_Paraphrasing_audio.pdf). This A4 version has a small speaker icon next to every English sentence that links to its audio file.
+
 ---
 
 ## What's inside
@@ -47,6 +49,9 @@ The lesson follows the printed *LINGUAPRINT / FINGERPRINT C1* booklet, section b
 ├── audio/            157 MP3 files, 001.mp3 … 157.mp3, in reading order
 │                     (a sentence that appears several times shares one file)
 ├── fonts/            DejaVu Sans (English) and Vazirmatn (Persian) + their licence files
+├── The_Art_of_Paraphrasing_audio.pdf   printable A4 version with audio links
+├── robots.txt        asks search engines not to crawl (the page also has a noindex tag)
+├── _config.yml       keeps README.md off the published site
 └── README.md         this file
 ```
 
@@ -93,6 +98,7 @@ GitHub Pages publishes the `main` branch (root folder). Every push updates the l
 این درس خودآموز دوزبانه (انگلیسی و فارسی) برای زبان‌آموزان **سطح C1** است. در آن یاد می‌گیرید یک جمله را با ساختار دیگری بازنویسی کنید، بی‌آنکه معنا، زمان، میزان قطعیت یا رابطهٔ منطقی آن تغییر کند.
 
 - **سایت:** https://englishwithmohy.github.io/Paraphrasing/
+- **نسخهٔ PDF:** با دکمهٔ **Download PDF** در بالای سایت، نسخهٔ چاپی A4 را دانلود کنید. کنار هر جملهٔ انگلیسی یک آیکون بلندگو هست که به فایل صوتی همان جمله لینک شده است.
 - **صدا برای همهٔ جمله‌های انگلیسی** با سه صدا: راوی، صدای زن دوم و صدای مرد. سرعت پخش را می‌توانید روی ۰٫۷۵، ۱ یا ۱٫۲۵ بگذارید.
 - **روی گوشی و کامپیوتر** درست نمایش داده می‌شود.
 - **استفادهٔ آفلاین:** از دکمهٔ Code گزینهٔ Download ZIP را بزنید، فایل را باز کنید و روی `index.html` دوبار کلیک کنید.
